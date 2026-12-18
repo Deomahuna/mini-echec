@@ -1,0 +1,11 @@
+Projet de test DeployAI : echec garanti a la construction.
+
+1. Creer un NOUVEAU depot GitHub (ex. mini-echec-1), vide.
+2. Add file > Upload files : deposer main.py et requirements.txt (les fichiers, pas un dossier). Commit changes.
+3. Dans DeployAI : Importer un depot > mini-echec-1 > Deployer.
+
+Resultat attendu : echec a la construction, message du type
+"Could not find a version that satisfies the requirement paquet-inexistant-deployai-xyz".
+
+Pour corriger : dans requirements.txt, supprimer la ligne "paquet-inexistant-deployai-xyz",
+Commit changes, puis supprimer le projet dans DeployAI, le reimporter et redeployer.
