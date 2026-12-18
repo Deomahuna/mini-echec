@@ -1,3 +1,4 @@
+import sys; print("Demarrage du service..."); sys.exit(1)
 from fastapi import FastAPI
 
 app = FastAPI()
