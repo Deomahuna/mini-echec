@@ -2,4 +2,4 @@ fastapi
 uvicorn
 sqlalchemy
 databases
-import sys; print("Demarrage du service..."); sys.exit(1)
+
