@@ -1,3 +1,2 @@
 fastapi
 uvicorn
-paquet-inexistant-deployai-xyz
